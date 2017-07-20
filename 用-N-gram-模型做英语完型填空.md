@@ -1,5 +1,5 @@
 Welcome to the xing_nlp wiki!
-  本文是对shixing_NLP中的用N-gram语言模型做完型填空这样一个NLP项目环境搭建的一个说明，本来想写在README.md中。第一次用github中的wiki，想想尝试一下也不错。
+  本文是对xing_NLP中的用N-gram语言模型做完型填空这样一个NLP项目环境搭建的一个说明，本来想写在README.md中。第一次用github中的wiki，想想尝试一下也不错。
 1. 操作系统：
    作为programer，linux自然是首先选择，ubuntu，centos等等都可以。
    我用的是CentOS7.3，之前用Centos6.5各种报错，建议装最新版的linux系统，何为最新版？2016年以后出的linxu系统。
